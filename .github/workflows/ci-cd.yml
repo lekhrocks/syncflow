@@ -360,7 +360,7 @@ jobs:
 
       - name: Cosign image signature
         if: github.event_name != 'pull_request'
-        uses: sigstore/cosign-installer@v4.1.2
+        uses: sigstore/cosign-installer@v4.1.4
       - name: Sign container image (keyless)
         if: github.event_name != 'pull_request'
         run: |
